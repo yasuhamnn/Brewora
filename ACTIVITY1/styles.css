@@ -129,14 +129,6 @@
   
   .logo:hover { color: var(--color-accent); }
   
-.logo-icon {
-  flex-shrink: 0;
-  display: block;
-  width: 48px;
-  height: 48px;
-  object-fit: contain;
-}
-
 .logo-icon--sm {
   width: 40px;
   height: 40px;
@@ -831,13 +823,6 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-}
-
-.order-modal__logo {
-  flex-shrink: 0;
-  width: 36px;
-  height: 36px;
-  object-fit: contain;
 }
 
 .order-modal__header h2 {
